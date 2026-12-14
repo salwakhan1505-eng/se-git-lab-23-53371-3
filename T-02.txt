@@ -1,0 +1,14 @@
+ T-02
+
+User Story: View Vehicle and Owner Details
+
+As a Fitness Inspector,  
+I want to view vehicle and owner details,  
+So that I can verify the vehicle and its ownership during inspection.
+
+Acceptance Criteria:
+1. The system displays the vehicle registration number.
+2. The system displays vehicle information.
+3. The system displays the owner's name.
+4. The system displays the owner's contact information.
+5. The Fitness Inspector can access details of vehicles assigned for inspection.

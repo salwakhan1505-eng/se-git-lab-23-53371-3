@@ -10,3 +10,15 @@
 
 &#x20;Updated project features documentation.
 
+
+
+T-02: View Vehicle and Owner Details
+
+Added the feature for viewing vehicle registration numbers.
+
+Added vehicle information for inspection.
+
+Added vehicle owner's name and contact information.
+
+Updated project features documentation.
+

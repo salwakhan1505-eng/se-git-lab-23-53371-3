@@ -8,3 +8,17 @@ T-01: View Inspection Appointments
 
 &#x20;Identify vehicles that need inspection.
 
+
+
+&#x20;T-02: View Vehicle and Owner Details
+
+
+
+Allows the Fitness Inspector to view vehicle registration numbers.
+
+Displays relevant vehicle information.
+
+Shows vehicle owner's name and contact information.
+
+Helps the inspector verify vehicle and ownership details during inspection.
+
