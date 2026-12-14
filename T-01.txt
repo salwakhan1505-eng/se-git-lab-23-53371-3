@@ -1,0 +1,11 @@
+Serial: T-01
+
+User Story:
+As a Fitness Inspector,
+I want to view inspection appointments,
+So that I can manage my assigned inspections.
+
+Acceptance Criteria:
+1. The inspector can view assigned appointments.
+2. The appointment date and time are displayed.
+3. The vehicle information is visible.
